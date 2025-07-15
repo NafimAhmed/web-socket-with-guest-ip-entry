@@ -1,3 +1,9 @@
+
+
+
+
+
+
 from fastapi import FastAPI, HTTPException, WebSocket, WebSocketDisconnect
 from pydantic import BaseModel
 from motor.motor_asyncio import AsyncIOMotorClient
@@ -112,3 +118,4 @@ async def websocket_endpoint(websocket: WebSocket):
 @app.get("/")
 def root():
     return {"message": "Chat App is running"}
+
